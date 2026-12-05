@@ -1,0 +1,21 @@
+{
+  "name": "petri-cfu-counter",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "浏览器内培养皿菌落成像与计数系统 (TypeScript + WebGL2 + IndexedDB)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "bench": "node --experimental-strip-types src/bench/run-bench.ts",
+    "test": "node --experimental-strip-types src/bench/e2e-test.ts",
+    "test:imports": "node --experimental-strip-types src/bench/import-test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "~5.6.3",
+    "vite": "^5.4.10"
+  }
+}
