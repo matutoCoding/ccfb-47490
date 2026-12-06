@@ -16,3 +16,17 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# 构建产物
+dist/
+
+# 调试/基准临时输出（证据性 JSON 保留）
+debug-out/
+bench-*.txt
+bench-run.txt
+tune-out*.txt
+profile-out.txt
+*.log
+
+# 本地 npm 缓存/日志
+tmpnpm-cache/

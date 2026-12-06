@@ -1,0 +1,23 @@
+{
+  "name": "colony-counter-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "浏览器端培养皿菌落成像与计数系统 (TypeScript + WebGL2, 自研打光成像与分割)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "benchmark": "tsx scripts/benchmark.ts",
+    "benchmark:json": "tsx scripts/benchmark.ts --json benchmark-report.json",
+    "browser-check": "node scripts/browser-check.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "puppeteer-core": "^26.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.0"
+  }
+}
