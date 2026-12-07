@@ -1,0 +1,20 @@
+{
+  "name": "colony-scope",
+  "version": "1.0.0",
+  "private": true,
+  "description": "培养皿菌落成像与计数系统 (TypeScript + WebGL2 + IndexedDB)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "bench:cpu": "tsx scripts/bench-cpu.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}

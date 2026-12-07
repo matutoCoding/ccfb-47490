@@ -13,6 +13,10 @@ credentials*.json
 .npmrc
 .pypirc
 node_modules/
+dist/
+tmp-headless/
+tmpnpm-cache/
+debug/
 __pycache__/
 .venv/
 venv/
